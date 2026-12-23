@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAGNOOR | Detalles que merecen ser recordados</title>
+<meta name="description" content="Diseños personalizados y productos digitales listos para imprimir.">
+<link rel="icon" href="assets/isotipo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Nunito+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="barra">
+  <a href="#inicio" aria-label="Inicio"><img class="iso" src="assets/isotipo.png" alt="Isotipo de MAGNOOR"></a>
+  <button id="menu-boton" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu">
+    <a href="#catalogo">Catálogo</a><a href="#proceso">¿Cómo funciona?</a><a href="#sobre">Sobre MAGNOOR</a><a href="#contacto">Contacto</a><a href="#registro">Registro</a>
+  </nav>
+</header>
+<main>
+  <section id="inicio" class="portada">
+    <div class="carta">
+      <img src="assets/logo-principal.png" alt="MAGNOOR">
+      <h1>Detalles que merecen ser recordados</h1>
+      <p>Cartas, invitaciones, felicitaciones y documentos personalizados, en formato digital y listos para imprimir.</p>
+      <div class="acciones">
+        <a class="boton" href="#catalogo">Explorar diseños</a>
+        <a class="boton claro" href="#" data-wa="Hola MAGNOOR, quiero hacer un pedido.">Hacer un pedido</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalogo">
+    <h2>Catálogo</h2>
+    <p class="intro">Muestras de diseño con nombres y datos de ejemplo. Toca una para verla en grande; la tuya se personaliza a tu gusto.</p>
+    <div id="productos" class="rejilla"></div>
+    <noscript>Activa JavaScript para ver el catálogo.</noscript>
+  </section>
+
+  <section id="proceso" class="banda">
+    <h2>¿Cómo funciona?</h2>
+    <ol class="pasos">
+      <li>Explora el catálogo y encuentra el diseño que necesitas.</li>
+      <li>Contacta con MAGNOOR por WhatsApp y explica tu idea.</li>
+      <li>Recibe tu diseño digital personalizado.</li>
+      <li>Nuestros diseños tienen costo. El precio puede variar según el tipo de carta o documento; pide tu cotización por WhatsApp.</li> </ol>
+  </section>
+
+  <section id="sobre" class="centrado">
+    <img class="iso grande" src="assets/isotipo.png" alt="">
+    <h2>Sobre MAGNOOR</h2>
+    <p>MAGNOOR busca convertir tus ideas y ocasiones especiales en diseños digitales personalizados. Cartas de cumpleaños y de amor, invitaciones para eventos, hojas decorativas y encargos especiales pensados para ti.</p>
+  </section>
+
+  <section id="registro" class="centrado">
+    <h2>Únete a MAGNOOR</h2>
+    <p>Regístrate con tu nombre y correo. MAGNOOR los guardará para su lista de registrados.</p>
+    <form id="form-registro" class="formulario">
+      <label>Nombre<input name="nombre" autocomplete="name" minlength="2" maxlength="80" required></label>
+      <label>Correo electrónico<input name="correo" type="email" autocomplete="email" maxlength="254" required></label>
+      <button class="boton">Registrarme</button>
+    </form>
+    <p id="bienvenida" role="status"></p>
+  </section>
+
+  <section id="contacto" class="banda centrado">
+    <h2>Hablemos de tu idea</h2>
+    <p>Escríbenos para pedir información o una cotización.</p>
+    <a class="boton" href="#" data-wa="Hola MAGNOOR, quiero pedir información y una cotización.">Escribir por WhatsApp</a>
+    <p>Correo: <span id="correo">disponible próximamente</span></p>
+  </section>
+</main>
+<footer class="centrado">
+  <img class="iso" src="assets/isotipo.png" alt="">
+  <h2>Créditos y colaboraciones</h2>
+  <p>Patrocinio tecnológico: NEXORA.</p>
+  <p>Colaboración creativa: [negocioA]</p>
+  <p>MAGNOOR.</p>
+</footer>
+<a class="flotante boton" href="#" data-wa="Hola MAGNOOR, quiero más información.">WhatsApp</a>
+<p id="aviso" role="status"></p>
+<button id="acceso" type="button" aria-label="Acceso administrativo">✦</button>
+<dialog id="panel" aria-labelledby="panel-titulo">
+  <h2 id="panel-titulo">Panel Maestro</h2>
+  <form id="form-admin" class="formulario">
+    <label>Contraseña<input name="password" type="password" autocomplete="current-password" required></label>
+    <button class="boton">Entrar</button>
+  </form>
+  <div id="datos" hidden>
+    <div class="cifras"><p><b id="n-visitantes"></b>Visitantes</p><p><b id="n-visitas"></b>Visitas</p><p><b id="n-usuarios"></b>Registrados</p></div>
+    <h3>Registros recientes</h3>
+    <ul id="recientes"></ul>
+    <div class="acciones"><button id="actualizar" type="button" class="boton">Actualizar</button><button id="salir" type="button" class="boton claro">Cerrar sesión</button></div>
+  </div>
+  <p id="panel-aviso" role="status"></p>
+  <button id="cerrar" type="button" class="boton claro">Cerrar</button>
+</dialog>
+<script src="js/script.js"></script>
+</body>
+</html>
